@@ -1,0 +1,9 @@
+{
+  "name": "Turmduell",
+  "short_name": "Turmduell",
+  "start_url": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0e150e",
+  "theme_color": "#1b2a1b"
+}
